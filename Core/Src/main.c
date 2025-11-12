@@ -24,6 +24,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "../Impl/led_toggle.h"
 
 /* USER CODE END Includes */
 
@@ -96,6 +97,8 @@ int main(void)
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
+  led_toggle();
+
   while (1)
   {
     /* USER CODE END WHILE */
