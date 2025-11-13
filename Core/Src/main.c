@@ -24,7 +24,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "../Impl/led_toggle.h"
+#include "led_toggle.h"
 
 /* USER CODE END Includes */
 

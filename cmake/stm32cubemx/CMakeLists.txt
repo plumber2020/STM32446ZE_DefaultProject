@@ -15,8 +15,8 @@ set(MX_Include_Dirs
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Drivers/CMSIS/Device/ST/STM32F4xx/Include
     ${CMAKE_CURRENT_SOURCE_DIR}/../../Drivers/CMSIS/Include
-# #myDir
-#     ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Impl
+#myDir
+    ${CMAKE_CURRENT_SOURCE_DIR}/../../Impl
 
 )
 
@@ -57,7 +57,7 @@ set(STM32_Drivers_Src
 
 # Drivers Midllewares
 set(MX_Midllewares_Src
-    ${CMAKE_CURRENT_SOURCE_DIR}/../../Core/Impl/led_toggle.c
+    ${CMAKE_CURRENT_SOURCE_DIR}/../../Impl/led_toggle.c
 )
 
 
